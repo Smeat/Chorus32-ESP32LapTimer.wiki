@@ -4,7 +4,8 @@ Me swinging the quad at the bench:
 
 [[images/bench_data.png]]
 
-A real life example I did. I was rather slow, since the gate was small with my notebook right next to it:
+A real life example I did. I was rather slow, since the gate was small with my notebook right next to it.
+Threshold was determined by using the treshold setup function (145 threshold, filter was a single first order lowpass with a 20Hz cutoff, sampling rate was 6000Hz):
 [Data](images/slow_run/slow_run.log)
 [[images/slow_run/Figure_2.png]]
 [[images/slow_run/Figure_3.png]]
