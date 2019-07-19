@@ -3,3 +3,19 @@ Here is some random test data:
 Me swinging the quad at the bench:
 
 [[images/bench_data.png]]
+
+A real life example I did. I was rather slow, since the gate was small with my notebook right next to it:
+
+[[images/slow_run/Figure_2.png]]
+[[images/slow_run/Figure_3.png]]
+[[images/slow_run/Figure_4.png]]
+[[images/slow_run/Figure_5.png]]
+[[images/slow_run/Figure_6.png]]
+[[images/slow_run/Figure_7.png]]
+[[images/slow_run/Figure_8.png]]
+[[images/slow_run/Figure_9.png]]
+[[images/slow_run/Figure_10.png]]
+[[images/slow_run/Figure_11.png]]
+[[images/slow_run/Figure_12.png]]
+[[images/slow_run/Figure_13.png]]
+[[images/slow_run/Figure_14.png]]
