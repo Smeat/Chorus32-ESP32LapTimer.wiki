@@ -10,7 +10,7 @@ Threshold was determined by using the treshold setup function (145 threshold, fi
 
 Horizontal line is the threshold.
 Thick blue raw below threshold. Thick orange above threshold or 500 samples after
-Thins green and red filtered data
+Thin green and red filtered data
 
 [[images/slow_run/Figure_2.png]]
 [[images/slow_run/Figure_3.png]]
